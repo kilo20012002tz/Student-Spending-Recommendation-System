@@ -1,0 +1,3 @@
+First thing our recommendation model will ask the user Monthly Allowance
+Then it will ask questions like where do you spend the money by how much percentage then
+The model will suggest (recommend) things that the user can do to organise Allowance and save money without affecting his previous lifestyle
